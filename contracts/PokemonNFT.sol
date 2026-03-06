@@ -44,7 +44,7 @@ contract PokemonNFT is ERC721 {
     ) public {
         require(
             gameOwner == msg.sender,
-            unicode"Somente o dono do jogo pode criar novos pókemons."
+            "Somente o dono do jogo pode criar novos pokemons."
         );
         uint id = pokemons.length;
         pokemons.push(Pokemon(name, img, 1));
